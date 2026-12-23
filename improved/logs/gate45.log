@@ -1,0 +1,5 @@
+GATE4 emp_value (300,) (300,) max diff 0.0 first/last 1.4736552047729492 999.0 NaN 0 0
+GATE4 u (57,) (57,) max diff 0.0 first/last 0.9957755441288072 0.6579791604341388 NaN 0 0
+GATE4 low_skill_wage_emp (55,) (55,) max diff 0.0 first/last 1.0 1.1222703456878662 NaN 0 0
+GATE5 data years 41-85 0.00e+00, before 4.74e-04, after 1.60e-05, last 0.6188652055822997
+Lvector 6.23e-05 logistic parameters [ 2.56811855  3.6552847  13.92384674 -2.14272722]

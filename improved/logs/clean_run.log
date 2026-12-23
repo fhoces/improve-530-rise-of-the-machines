@@ -1,0 +1,46 @@
+  pass 1 against shipped baseline panel A: n 25, share within 4% 1.00, largest relative difference 2.75e-05, same direction True -> pass
+  pass 1 against shipped baseline panel B: n 25, share within 4% 1.00, largest relative difference 2.12e-06, same direction True -> pass
+  pass 1 against shipped baseline panel C: n 25, share within 4% 1.00, largest relative difference 2.89e-05, same direction True -> pass
+  pass 1 against shipped baseline panel D (also checked): n 25, share within 4% 1.00, largest relative difference 1.07e-04, same direction True -> pass
+  pass 1 against shipped baseline: PASSED (panels A, B, C)
+  pass 1 against printed Figure 3 panel A: n 25, share within 4% 1.00, largest relative difference 1.14e-02, same direction True -> pass
+  pass 1 against printed Figure 3 panel B: n 25, share within 4% 1.00, largest relative difference 5.45e-03, same direction True -> pass
+  pass 1 against printed Figure 3 panel C: n 25, share within 4% 1.00, largest relative difference 7.09e-03, same direction True -> pass
+  pass 1 against printed Figure 3 panel D (also checked): n 25, share within 4% 1.00, largest relative difference 1.83e-02, same direction True -> pass
+  pass 1 against printed Figure 3: PASSED (panels A, B, C)
+  pass 1 against the 30-year file (first pairing) panel A: n 25, share within 4% 0.88, largest relative difference 4.65e-02, same direction True -> MISS
+  pass 1 against the 30-year file (first pairing) panel B: n 25, share within 4% 1.00, largest relative difference 1.39e-02, same direction True -> pass
+  pass 1 against the 30-year file (first pairing) panel C: n 25, share within 4% 1.00, largest relative difference 1.32e-02, same direction True -> pass
+  pass 1 against the 30-year file (first pairing) panel D (also checked): n 25, share within 4% 0.24, largest relative difference 1.09e-01, same direction True -> MISS
+  pass 1 against the 30-year file (first pairing): MISSED (panels A, B, C)
+  flat line at 1963 against shipped baseline panel A: n 25, share within 4% 0.24, largest relative difference 2.06e-01, same direction False -> MISS
+  flat line at 1963 against shipped baseline panel B: n 25, share within 4% 0.40, largest relative difference 1.30e-01, same direction False -> MISS
+  flat line at 1963 against shipped baseline panel C: n 25, share within 4% 0.08, largest relative difference 6.22e-01, same direction False -> MISS
+  flat line at 1963 against shipped baseline panel D (also checked): n 25, share within 4% 0.04, largest relative difference 8.40e-01, same direction False -> MISS
+  flat line at 1963 against shipped baseline: MISSED (panels A, B, C)
+  pass 2 against shipped 30-year panel A: n 25, share within 4% 1.00, largest relative difference 2.59e-05, same direction True -> pass
+  pass 2 against shipped 30-year panel B: n 25, share within 4% 1.00, largest relative difference 1.98e-06, same direction True -> pass
+  pass 2 against shipped 30-year panel C: n 25, share within 4% 1.00, largest relative difference 2.73e-05, same direction True -> pass
+  pass 2 against shipped 30-year panel D (also checked): n 25, share within 4% 1.00, largest relative difference 7.11e-05, same direction True -> pass
+  pass 2 against shipped 30-year: PASSED (panels A, B, C)
+  pass 2 against printed Figure A1 panel A: n 25, share within 4% 1.00, largest relative difference 2.55e-02, same direction True -> pass
+  pass 2 against printed Figure A1 panel B: n 25, share within 4% 1.00, largest relative difference 5.48e-03, same direction True -> pass
+  pass 2 against printed Figure A1 panel C: n 25, share within 4% 1.00, largest relative difference 1.25e-02, same direction True -> pass
+  pass 2 against printed Figure A1 panel D (also checked): n 25, share within 4% 0.96, largest relative difference 5.30e-02, same direction True -> pass
+  pass 2 against printed Figure A1: PASSED (panels A, B, C)
+  pass 2, all 824 values: largest relative difference 5.75e-04
+  pass 1 solution: paths n G h v K c w, largest relative difference 1.8e-04 1.9e-04 7.3e-04 1.9e-04 9.1e-05 5.7e-05 5.7e-04 | first 200 years 1.8e-04 1.9e-04 7.3e-04 1.9e-04 9.1e-05 5.7e-05 5.7e-04 | last 25 entries 5.9e-05
+  pass 2 solution: paths n G h v K c w, largest relative difference 1.5e-04 1.3e-04 7.5e-04 1.9e-04 9.5e-05 5.9e-05 5.8e-04 | first 200 years 1.5e-04 1.3e-04 7.5e-04 1.9e-04 9.5e-05 5.9e-05 5.8e-04 | last 25 entries 6.2e-05
+  Hvector the pass used: last 0.6188652055822997
+  TEXT pass 1 labor share fall 1963-2011 7.58, 1963-2012 7.66, from its highest value since 1923 to 2012 7.87
+     5-year window, centred: peak 1983 at 1.31 percent; 2005 0.44 percent
+     5-year window, trailing: peak 1985 at 1.31 percent; 2005 0.68 percent
+     5-year window, leading: peak 1981 at 1.31 percent; 2005 0.56 percent
+     G: 1963 0.0246, 1986 0.192, 2012 0.629, steady state 0.915
+  TEXT stored baseline solution labor share fall 1963-2011 7.58, 1963-2012 7.66, from its highest value since 1923 to 2012 7.87
+     5-year window, centred: peak 1983 at 1.31 percent; 2005 0.44 percent
+     5-year window, trailing: peak 1985 at 1.31 percent; 2005 0.68 percent
+     5-year window, leading: peak 1981 at 1.31 percent; 2005 0.56 percent
+     G: 1963 0.0246, 1986 0.192, 2012 0.629, steady state 0.915
+  article text: fall 8.7 p.p.; peak 1984 at 1.31 percent; 0.52 percent in 2005; G 2.5 percent in 1963, 20 by 1986, 64 by 2012, steady state 92
+exit 0

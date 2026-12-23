@@ -1,0 +1,78 @@
+== test_vec2mat
+PASS  five values, 3 columns
+PASS  five values, 4 columns
+PASS  a column gives the same
+PASS  a full last row has no padding
+PASS  the size of the authors' call: 215 values, 4 columns, one padded zero
+PASS  a wrong column count is refused
+peak memory 0.09 GB
+== test_xlsread
+PASS  file alone, empty cell inside is NaN
+PASS  17 digits survive
+PASS  file and range
+PASS  range past the end of the sheet
+PASS  file, sheet and range
+PASS  sheet name in another case
+PASS  chart sheet first is passed over, dates and header rows dropped, inner text is NaN
+PASS  dates kept as day numbers when asked
+PASS  leading and trailing text columns dropped, an empty first sheet passed over
+PASS  a path before the file name, with either slash
+PASS  file name in another case
+PASS  two letter columns are read
+PASS  unknown file stops
+PASS  unknown sheet stops
+PASS  chart sheet by name stops
+PASS  a sheet name in place of a range stops
+PASS  a sheet number stops
+PASS  no folder stops
+peak memory 0.09 GB
+== test_fmincon
+PASS  optimoptions gives a struct with the option
+PASS  optimoptions refuses another solver
+PASS  bounded example, x = 1, 2, value -2/3
+PASS  x keeps the row shape of x0
+PASS  Rosenbrock with gradient, infinite bounds, 1e-8
+PASS  Rosenbrock without gradient or options, 1e-6
+PASS  Rosenbrock with an active upper bound
+PASS  option names in another case
+PASS  options from optimoptions, new spelling
+PASS  logistic fit recovers the curve to 1e-6
+PASS  three equations, row start, 1e-6 relative
+PASS  more than 100 unknowns refused
+PASS  a linear constraint is refused
+warning: optimset: unrecognized option: 'TolCon'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    test_fmincon at line 45 column 1
+
+peak memory 0.09 GB
+== test_lsqnonlin
+PASS  Rosenbrock, x = 1, 1, sum of squares below 1e-12
+PASS  seven outputs with the documented fields
+PASS  second output is the sum of squares of the third
+PASS  upper bound 0.5 on x1: x = 0.5, 0.25, sum of squares 0.25
+PASS  the multiplier of the active bound is positive, the others zero
+PASS  ten residuals, no Jacobian: x = 0.2578, 0.2578, sum of squares 124.3622
+PASS  MaxIter 1 gives exitflag 0
+PASS  started at the answer it stays there
+PASS  option names in another case
+PASS  a start outside the bounds is moved inside
+PASS  steps to a complex residual are refused
+PASS  many unknowns without a Jacobian refused
+PASS  a Jacobian of the wrong size refused
+PASS  steps cut by a bound come back to the root
+peak memory 0.09 GB
+== test_lsqnonlin_large
+lsqnonlin stand-in: 140028 residuals, 140025 unknowns, 4260098 nonzeros; start, sum of squares 2.084327e+04
+    1  mu 4.7e-04  largest step 4.474e-01  sum of squares 6.791858e+01  accepted
+    2  mu 4.7e-05  largest step 4.805e-02  sum of squares 1.086416e-03  accepted
+    3  mu 4.7e-06  largest step 5.614e-04  sum of squares 2.331346e-12  accepted
+    4  mu 4.7e-07  largest step 8.580e-08  sum of squares 1.023129e-22  accepted
+lsqnonlin stand-in: exitflag 1, zero residual or zero projected gradient, 4 iterations, sum of squares 1.023129e-22
+size 140028 by 140025, nonzeros 4260098, 4 iterations, 3.1 seconds, 0.76 seconds an iteration
+PASS  large sparse problem: root found to 1e-8
+PASS  the Jacobian stayed sparse
+PASS  under 10 minutes an iteration (stop S4)
+peak memory 1.04 GB
+ALL PASS

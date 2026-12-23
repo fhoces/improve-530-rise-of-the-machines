@@ -1,0 +1,92 @@
+warning: optimset: unrecognized option: 'Derivativecheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    code/gate6_12.m at line 9 column 2
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    code/gate6_12.m at line 9 column 2
+
+warning: sqp: QP subproblem failed to converge in 200 iterations
+warning: called from
+    sqp at line 441 column 9
+    fmincon at line 71 column 6
+    code/gate6_12.m at line 10 column 3
+
+GATE6 baseline: objective 3.03e-20, relative differences  1.4e-01 3.7e-02 1.0e-02 1.1e-02 1.4e-02 2.3e-02 2.1e-01
+warning: optimset: unrecognized option: 'DerivativeCheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    code/gate6_12.m at line 16 column 2
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    code/gate6_12.m at line 16 column 2
+
+lsqnonlin stand-in: 140028 residuals, 140025 unknowns, 2819985 nonzeros; start, sum of squares 1.596839e-14
+    1  mu 3.4e+03  largest step 1.029e-11  sum of squares 1.592981e-14  accepted
+lsqnonlin stand-in: exitflag 2, step below TolX, 1 iterations, sum of squares 1.592981e-14
+ACTION12 baseline from the answer: 1 iterations, sum of squares 1.593e-14, exitflag 2, moved 2.53e-11 relative, 1.1s
+lsqnonlin stand-in: 140028 residuals, 140025 unknowns, 2819985 nonzeros; start, sum of squares 3.676210e+04
+    1  mu 3.7e+03  largest step 1.005e-01  sum of squares 1.542001e+03  accepted
+lsqnonlin stand-in: exitflag 0, iteration limit, 1 iterations, sum of squares 1.542001e+03
+ACTION12 one step from inguess: sums of squares [36762.1 1542], 1.1s
+warning: optimset: unrecognized option: 'Derivativecheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    code/gate6_12.m at line 9 column 2
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    code/gate6_12.m at line 9 column 2
+
+warning: sqp: QP subproblem failed to converge in 200 iterations
+warning: called from
+    sqp at line 441 column 9
+    fmincon at line 71 column 6
+    code/gate6_12.m at line 10 column 3
+
+GATE6 30yr: objective 1.35e-21, relative differences  1.2e-01 2.9e-02 8.1e-03 8.5e-03 1.1e-02 1.8e-02 2.0e-01
+warning: optimset: unrecognized option: 'DerivativeCheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    code/gate6_12.m at line 16 column 2
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    code/gate6_12.m at line 16 column 2
+
+lsqnonlin stand-in: 140028 residuals, 140025 unknowns, 2819985 nonzeros; start, sum of squares 1.483547e-14
+    1  mu 3.8e+03  largest step 1.970e-12  sum of squares 1.483340e-14  accepted
+lsqnonlin stand-in: exitflag 2, step below TolX, 1 iterations, sum of squares 1.483340e-14
+ACTION12 30yr from the answer: 1 iterations, sum of squares 1.483e-14, exitflag 2, moved 8.18e-12 relative, 1.1s
+        4.55 real         3.84 user         0.62 sys
+           754286592  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               98951  page reclaims
+                 139  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   2  signals received
+                  58  voluntary context switches
+                 707  involuntary context switches
+          3420631489  instructions retired
+          1111633906  cycles elapsed
+            67666736  peak memory footprint

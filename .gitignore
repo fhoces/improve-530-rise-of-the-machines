@@ -1,0 +1,14 @@
+__pycache__/
+*.pdf
+*.zip
+*.mat
+*.err
+.DS_Store
+improved/package/
+improved/out/shipped/
+improved/out/sheets/
+improved/out/article/
+improved/out/pass1/
+improved/out/pass2/
+improved/out/baseline_stored_valemp.csv
+improved/out/start_valemp.csv

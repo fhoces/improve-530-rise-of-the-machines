@@ -1,0 +1,33 @@
+col 20000 h 1e-07: worst 6.41e-03 at an entry of size 1.67e-08 (abs diff 1.1e-10)
+col 20000 h 1e-06: worst 3.69e-04 at an entry of size 1.67e-08 (abs diff 6.2e-12)
+col 20000 h 1e-05: worst 5.78e-06 at an entry of size 1.67e-08 (abs diff 9.7e-14)
+col 20000 h 1e-04: worst 4.85e-06 at an entry of size 1.67e-08 (abs diff 8.1e-14)
+col 20000 h 1e-03: worst 1.33e-05 at an entry of size 1.67e-08 (abs diff 2.2e-13)
+col 140000 h 1e-07: worst 6.17e-02 at an entry of size 1.01e-08 (abs diff 6.2e-10)
+col 140000 h 1e-06: worst 3.86e-03 at an entry of size 1.01e-08 (abs diff 3.9e-11)
+col 140000 h 1e-05: worst 3.84e-05 at an entry of size 1.01e-08 (abs diff 3.9e-13)
+col 140000 h 1e-04: worst 2.54e-05 at an entry of size 1.01e-08 (abs diff 2.6e-13)
+col 140000 h 1e-03: worst 1.04e-06 at an entry of size 1.26e+00 (abs diff 1.3e-06)
+col 140003 h 1e-07: worst 1.09e-04 at an entry of size 1.49e-06 (abs diff 1.6e-10)
+col 140003 h 1e-06: worst 1.27e-05 at an entry of size 1.49e-06 (abs diff 1.9e-11)
+col 140003 h 1e-05: worst 1.39e-04 at an entry of size 4.72e-06 (abs diff 6.6e-10)
+col 140003 h 1e-04: worst 1.40e-02 at an entry of size 4.72e-06 (abs diff 6.6e-08)
+col 140003 h 1e-03: worst 1.40e+00 at an entry of size 4.72e-06 (abs diff 6.6e-06)
+largest relative gap to the printed line: Figure 3 A B C D | Figure A1 A B C D
+Intermediate/sol_sim_use.mat #1 sigma 5.855                    0.0115 0.0054 0.0071 0.0183 | 0.0335 0.0194 0.0201 0.1138 |
+code/Main Quantitative Exercise/sol_sim_use_30.mat #1 sigma 5.800 0.0456 0.0171 0.0109 0.1005 | 0.0255 0.0055 0.0124 0.0530 |
+code/Main Quantitative Exercise/sol_sim_use.mat #1 sigma 5.826 0.0327 0.0131 0.0287 0.1264 | 0.0327 0.0188 0.0271 0.0966 |
+code/Main Quantitative Exercise/sol_sim_use.mat.mat #1 sigma 5.949 0.0084 0.0086 0.0163 0.0408 | 0.0263 0.0169 0.0148 0.0877 |
+code/Main Quantitative Exercise/inguesspathsaved.mat #1 sigma 5.949 0.0084 0.0086 0.0163 0.0408 | 0.0263 0.0169 0.0148 0.0877 |
+Intermediate/inguess.mat #1 sigma 5.917                        0.0305 0.0100 0.0125 0.1995 | 0.0251 0.0211 0.0186 0.1678 |
+code/closestNG_exercise/sol_sim_use.mat #1 sigma 5.952         0.0079 0.0084 0.0164 0.0334 | 0.0265 0.0172 0.0151 0.0873 |
+code/closestNG_exercise_factoraugmenting/sol_sim_use.mat #1 sigma 5.952 0.0079 0.0084 0.0164 0.0334 | 0.0265 0.0172 0.0151 0.0873 |
+code/Main Quantitative Exercise/different_starting_points.mat #1 sigma 5.881 0.0441 0.0144 0.0519 0.1159 | 0.0804 0.0203 0.0503 0.1633 |
+code/Main Quantitative Exercise/different_starting_points.mat #2 sigma 0.000 NaN NaN NaN NaN | NaN NaN NaN NaN |
+code/Main Quantitative Exercise/different_starting_points.mat #3 sigma 0.000 NaN NaN NaN NaN | NaN NaN NaN NaN |
+code/Main Quantitative Exercise/different_starting_points.mat #4 sigma 0.000 NaN NaN NaN NaN | NaN NaN NaN NaN |
+code/closestNG_exercise/different_starting_points.mat #1 sigma 5.955 0.0614 0.0066 0.0358 0.0676 | 0.0287 0.0161 0.0426 0.0968 |
+code/closestNG_exercise/different_starting_points.mat #2 sigma 0.000 NaN NaN NaN NaN | NaN NaN NaN NaN |
+code/closestNG_exercise/different_starting_points.mat #3 sigma 0.000 NaN NaN NaN NaN | NaN NaN NaN NaN |
+code/closestNG_exercise/different_starting_points.mat #4 sigma 0.000 NaN NaN NaN NaN | NaN NaN NaN NaN |
+MQE/emp_path_standard (864, m=108)                             0.0369 0.0154 0.0185 0.1076 | 0.0316 0.0126 0.0150 0.0891 |

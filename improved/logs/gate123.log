@@ -1,0 +1,21 @@
+T 20000 dt 1
+warning: time stamp for 'package/code/Main Quantitative Exercise/Relaxprocemp.m' is in the future
+warning: called from
+    code/gate123.m at line 11 column 1
+
+GATE1 panel A: baseline sol vs Fig3_wo_NG 1.13e-06 | 30yr sol vs FigA1 1.03e-09 | crossed 6.34e-02 | FigA1 vs cut of emp_path 0.00e+00
+GATE1 panel B: baseline sol vs Fig3_wo_NG 1.57e-07 | 30yr sol vs FigA1 1.34e-10 | crossed 1.39e-02 | FigA1 vs cut of emp_path 0.00e+00
+GATE1 panel C: baseline sol vs Fig3_wo_NG 3.68e-06 | 30yr sol vs FigA1 3.80e-09 | crossed 2.56e-02 | FigA1 vs cut of emp_path 0.00e+00
+GATE1 panel D: baseline sol vs Fig3_wo_NG 3.63e-07 | 30yr sol vs FigA1 3.34e-10 | crossed 1.25e-01 | FigA1 vs cut of emp_path 0.00e+00
+GATE1 30yr sol vs 824 stored values: 7.38e-09 (finite 824)
+warning: time stamp for 'package/code/Main Quantitative Exercise/Relaxprocest_par.m' is in the future
+warning: called from
+    code/gate123.m at line 22 column 8
+
+GATE2 baseline: length 140028, sum of squares 1.597e-14, max 3.06e-09, 0.03s
+GATE2 30yr: length 140028, sum of squares 1.484e-14, max 5.16e-08, 0.02s
+GATE3 size 140028 by 140025 sparse 1 nnz 2819985 bytes 46239968, 0.33s
+  col 20000 (block 1): entrywise 3.69e-04, of the column max 3.22e-11
+  col 140000 (block 7): entrywise 3.86e-03, of the column max 3.09e-11
+  col 140003 (block 8): entrywise 1.27e-05, of the column max 8.56e-11
+GATE3 columns 40, over 1e-5 entrywise 3, worst difference over the column max 6.98e-06

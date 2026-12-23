@@ -1,0 +1,630 @@
+warning: using the gnuplot graphics toolkit is discouraged
+
+The gnuplot graphics toolkit is not actively maintained and has a number
+of limitations that are unlikely to be fixed.  Communication with gnuplot
+uses a one-directional pipe and limited information is passed back to the
+Octave interpreter so most changes made interactively in the plot window
+will not be reflected in the graphics properties managed by Octave.  For
+example, if the plot window is closed with a mouse click, Octave will not
+be notified and will not update its internal list of open figure windows.
+The qt toolkit is recommended instead.
+driver: mode 1, Octave 10.3.0, start 22-Dec-2026 14:18:37
+External data loaded
+Quantitative Exercise - Baseline setting
+but only matching first 30 years
+ans = 5.8000
+warning: optimset: unrecognized option: 'Derivativecheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 37 column 1
+    main_file at line 172 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 37 column 1
+    main_file at line 172 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: sqp: QP subproblem failed to converge in 200 iterations
+warning: called from
+    sqp at line 441 column 9
+    fmincon at line 71 column 6
+    Simulationprecision_brute_par at line 53 column 2
+    main_file at line 172 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'DerivativeCheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 109 column 1
+    main_file at line 172 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 109 column 1
+    main_file at line 172 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'DerivativeCheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 120 column 2
+    main_file at line 172 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Hessian'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 120 column 2
+    main_file at line 172 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 120 column 2
+    main_file at line 172 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'DerivativeCheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 130 column 2
+    main_file at line 172 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'ScaleProblem'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 130 column 2
+    main_file at line 172 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'HessFcn'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 130 column 2
+    main_file at line 172 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 130 column 2
+    main_file at line 172 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+lsqnonlin stand-in: 140028 residuals, 140025 unknowns, 2819985 nonzeros; start, sum of squares 5.636085e+04
+    1  mu 3.7e+03  largest step 1.163e-01  sum of squares 2.907193e+03  accepted
+    2  mu 3.7e+02  largest step 9.599e-02  sum of squares 2.648786e+03  accepted
+    3  mu 3.7e+01  largest step 1.985e-01  sum of squares 1.597142e+03  accepted
+    4  mu 3.7e+00  largest step 2.359e-01  sum of squares 1.565351e+02  accepted
+    5  mu 3.7e-01  largest step 2.881e-01  sum of squares 1.763917e+01  accepted
+    6  mu 3.7e-02  largest step 2.109e-01  sum of squares 3.613394e+00  accepted
+    7  mu 3.7e-03  largest step 2.276e-01  sum of squares 2.917491e+00  accepted
+    8  mu 3.7e-03  largest step 9.815e-02  sum of squares 6.477746e-01  accepted
+    9  mu 3.7e-04  largest step 2.072e-01  sum of squares 6.673923e+00  refused
+   10  mu 3.7e-03  largest step 5.698e-02  sum of squares 3.509949e-01  accepted
+   11  mu 3.7e-04  largest step 1.844e-01  sum of squares 3.001932e+00  refused
+   12  mu 3.7e-03  largest step 4.113e-02  sum of squares 2.319506e-01  accepted
+   13  mu 3.7e-04  largest step 1.662e-01  sum of squares 1.500103e+00  refused
+   14  mu 3.7e-03  largest step 3.311e-02  sum of squares 1.698652e-01  accepted
+   15  mu 3.7e-04  largest step 1.510e-01  sum of squares 8.156468e-01  refused
+   16  mu 3.7e-03  largest step 2.850e-02  sum of squares 1.326899e-01  accepted
+   17  mu 3.7e-04  largest step 1.381e-01  sum of squares 4.772450e-01  refused
+   18  mu 3.7e-03  largest step 2.499e-02  sum of squares 1.085490e-01  accepted
+   19  mu 3.7e-04  largest step 1.269e-01  sum of squares 2.987656e-01  refused
+   20  mu 3.7e-03  largest step 2.221e-02  sum of squares 9.200723e-02  accepted
+   21  mu 3.7e-04  largest step 1.171e-01  sum of squares 1.994964e-01  refused
+   22  mu 3.7e-03  largest step 1.994e-02  sum of squares 8.022375e-02  accepted
+   23  mu 3.7e-04  largest step 1.085e-01  sum of squares 1.417436e-01  refused
+   24  mu 3.7e-03  largest step 1.805e-02  sum of squares 7.157440e-02  accepted
+   25  mu 3.7e-04  largest step 1.008e-01  sum of squares 1.068062e-01  refused
+   26  mu 3.7e-03  largest step 1.644e-02  sum of squares 6.506956e-02  accepted
+   27  mu 3.7e-04  largest step 9.393e-02  sum of squares 8.492545e-02  refused
+   28  mu 3.7e-03  largest step 1.506e-02  sum of squares 6.007666e-02  accepted
+   29  mu 3.7e-04  largest step 8.775e-02  sum of squares 7.078499e-02  refused
+   30  mu 3.7e-03  largest step 1.386e-02  sum of squares 5.617595e-02  accepted
+   31  mu 3.7e-04  largest step 8.215e-02  sum of squares 6.137873e-02  refused
+   32  mu 3.7e-03  largest step 1.280e-02  sum of squares 5.308039e-02  accepted
+   33  mu 3.7e-04  largest step 7.706e-02  sum of squares 5.495034e-02  refused
+   34  mu 3.7e-03  largest step 1.187e-02  sum of squares 5.058873e-02  accepted
+   35  mu 3.7e-04  largest step 7.242e-02  sum of squares 5.044332e-02  accepted
+   36  mu 1.5e-03  largest step 1.530e-02  sum of squares 3.952615e-02  accepted
+   37  mu 1.5e-04  largest step 8.652e-02  sum of squares 3.857371e-02  accepted
+   38  mu 1.5e-04  largest step 6.284e-02  sum of squares 3.193473e-02  accepted
+   39  mu 1.5e-05  largest step 2.454e-01  sum of squares 2.584134e-02  accepted
+   40  mu 1.5e-06  largest step 7.495e-01  sum of squares 3.677236e-02  refused
+   41  mu 1.5e-05  largest step 1.511e-01  sum of squares 2.330957e-02  accepted
+   42  mu 1.5e-06  largest step 6.649e-01  sum of squares 2.413688e-02  refused
+   43  mu 1.5e-05  largest step 1.157e-01  sum of squares 2.166456e-02  accepted
+   44  mu 1.5e-06  largest step 6.102e-01  sum of squares 1.877953e-02  accepted
+   45  mu 1.5e-06  largest step 4.205e-01  sum of squares 8.204237e-03  accepted
+   46  mu 3.7e-07  largest step 7.518e-01  sum of squares 2.975961e-03  accepted
+   47  mu 3.7e-07  largest step 3.489e-01  sum of squares 4.032116e-04  accepted
+   48  mu 3.7e-07  largest step 1.625e-01  sum of squares 8.220742e-05  accepted
+   49  mu 3.7e-07  largest step 7.555e-02  sum of squares 1.740158e-05  accepted
+   50  mu 3.7e-07  largest step 3.508e-02  sum of squares 3.726088e-06  accepted
+   51  mu 3.7e-07  largest step 1.627e-02  sum of squares 8.001322e-07  accepted
+   52  mu 3.7e-07  largest step 7.546e-03  sum of squares 1.719165e-07  accepted
+   53  mu 3.7e-07  largest step 3.498e-03  sum of squares 3.694063e-08  accepted
+   54  mu 3.7e-07  largest step 1.622e-03  sum of squares 7.937552e-09  accepted
+   55  mu 3.7e-07  largest step 7.518e-04  sum of squares 1.705550e-09  accepted
+   56  mu 3.7e-07  largest step 3.485e-04  sum of squares 3.664784e-10  accepted
+   57  mu 3.7e-07  largest step 1.615e-04  sum of squares 7.875497e-11  accepted
+   58  mu 3.7e-07  largest step 7.488e-05  sum of squares 1.693277e-11  accepted
+   59  mu 3.7e-07  largest step 3.471e-05  sum of squares 3.649265e-12  accepted
+   60  mu 3.7e-07  largest step 1.609e-05  sum of squares 7.950937e-13  accepted
+   61  mu 3.7e-07  largest step 7.458e-06  sum of squares 1.818299e-13  accepted
+   62  mu 3.7e-07  largest step 3.457e-06  sum of squares 5.006057e-14  accepted
+   63  mu 3.7e-07  largest step 1.602e-06  sum of squares 2.174785e-14  accepted
+   64  mu 3.7e-07  largest step 7.428e-07  sum of squares 1.566442e-14  accepted
+   65  mu 3.7e-07  largest step 3.443e-07  sum of squares 1.435730e-14  accepted
+   66  mu 3.7e-07  largest step 1.596e-07  sum of squares 1.407644e-14  accepted
+   67  mu 3.7e-07  largest step 7.398e-08  sum of squares 1.401610e-14  accepted
+   68  mu 3.7e-07  largest step 3.429e-08  sum of squares 1.400313e-14  accepted
+   69  mu 3.7e-07  largest step 1.590e-08  sum of squares 1.400034e-14  accepted
+   70  mu 3.7e-07  largest step 7.368e-09  sum of squares 1.399975e-14  accepted
+lsqnonlin stand-in: exitflag 2, step below TolX, 70 iterations, sum of squares 1.399975e-14
+warning: Matlab-style short-circuit operation performed for operator &
+warning: called from
+    Simulationprecision_brute_par at line 249 column 7
+    main_file at line 172 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+ Columns 1 through 7:
+
+   5.800000   0.862300   0.600000   0.597500   0.424900   0.430000   0.550000
+
+ Columns 8 through 14:
+
+   1.000500   0.398000   0.660000   0.034000   1.120000   0.158800   0.010700
+
+ Column 15:
+
+   0.763400
+ans =
+
+  -1.1750e-01   8.1000e-03   2.9232e+00
+
+warning: optimset: unrecognized option: 'Derivativecheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Monte_carlo at line 72 column 5
+    main_file at line 180 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Monte_carlo at line 72 column 5
+    main_file at line 180 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Derivativecheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 37 column 1
+    Monte_carlo at line 89 column 3
+    main_file at line 180 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 37 column 1
+    Monte_carlo at line 89 column 3
+    main_file at line 180 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: sqp: QP subproblem failed to converge in 200 iterations
+warning: called from
+    sqp at line 441 column 9
+    fmincon at line 71 column 6
+    Simulationprecision_brute_par at line 53 column 2
+    Monte_carlo at line 89 column 3
+    main_file at line 180 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'DerivativeCheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 109 column 1
+    Monte_carlo at line 89 column 3
+    main_file at line 180 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 109 column 1
+    Monte_carlo at line 89 column 3
+    main_file at line 180 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'DerivativeCheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 120 column 2
+    Monte_carlo at line 89 column 3
+    main_file at line 180 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Hessian'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 120 column 2
+    Monte_carlo at line 89 column 3
+    main_file at line 180 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 120 column 2
+    Monte_carlo at line 89 column 3
+    main_file at line 180 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'DerivativeCheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 130 column 2
+    Monte_carlo at line 89 column 3
+    main_file at line 180 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'ScaleProblem'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 130 column 2
+    Monte_carlo at line 89 column 3
+    main_file at line 180 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'HessFcn'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 130 column 2
+    Monte_carlo at line 89 column 3
+    main_file at line 180 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 130 column 2
+    Monte_carlo at line 89 column 3
+    main_file at line 180 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+lsqnonlin stand-in: 140028 residuals, 140025 unknowns, 2819985 nonzeros; start, sum of squares 5.636085e+04
+    1  mu 3.7e+03  largest step 1.163e-01  sum of squares 2.907193e+03  accepted
+    2  mu 3.7e+02  largest step 9.599e-02  sum of squares 2.648786e+03  accepted
+    3  mu 3.7e+01  largest step 1.985e-01  sum of squares 1.597142e+03  accepted
+    4  mu 3.7e+00  largest step 2.359e-01  sum of squares 1.565351e+02  accepted
+    5  mu 3.7e-01  largest step 2.881e-01  sum of squares 1.763917e+01  accepted
+    6  mu 3.7e-02  largest step 2.109e-01  sum of squares 3.613394e+00  accepted
+    7  mu 3.7e-03  largest step 2.276e-01  sum of squares 2.917491e+00  accepted
+    8  mu 3.7e-03  largest step 9.815e-02  sum of squares 6.477746e-01  accepted
+    9  mu 3.7e-04  largest step 2.072e-01  sum of squares 6.673923e+00  refused
+   10  mu 3.7e-03  largest step 5.698e-02  sum of squares 3.509949e-01  accepted
+   11  mu 3.7e-04  largest step 1.844e-01  sum of squares 3.001932e+00  refused
+   12  mu 3.7e-03  largest step 4.113e-02  sum of squares 2.319506e-01  accepted
+   13  mu 3.7e-04  largest step 1.662e-01  sum of squares 1.500103e+00  refused
+   14  mu 3.7e-03  largest step 3.311e-02  sum of squares 1.698652e-01  accepted
+   15  mu 3.7e-04  largest step 1.510e-01  sum of squares 8.156468e-01  refused
+   16  mu 3.7e-03  largest step 2.850e-02  sum of squares 1.326899e-01  accepted
+   17  mu 3.7e-04  largest step 1.381e-01  sum of squares 4.772450e-01  refused
+   18  mu 3.7e-03  largest step 2.499e-02  sum of squares 1.085490e-01  accepted
+   19  mu 3.7e-04  largest step 1.269e-01  sum of squares 2.987656e-01  refused
+   20  mu 3.7e-03  largest step 2.221e-02  sum of squares 9.200723e-02  accepted
+   21  mu 3.7e-04  largest step 1.171e-01  sum of squares 1.994964e-01  refused
+   22  mu 3.7e-03  largest step 1.994e-02  sum of squares 8.022375e-02  accepted
+   23  mu 3.7e-04  largest step 1.085e-01  sum of squares 1.417436e-01  refused
+   24  mu 3.7e-03  largest step 1.805e-02  sum of squares 7.157440e-02  accepted
+   25  mu 3.7e-04  largest step 1.008e-01  sum of squares 1.068062e-01  refused
+   26  mu 3.7e-03  largest step 1.644e-02  sum of squares 6.506956e-02  accepted
+   27  mu 3.7e-04  largest step 9.393e-02  sum of squares 8.492545e-02  refused
+   28  mu 3.7e-03  largest step 1.506e-02  sum of squares 6.007666e-02  accepted
+   29  mu 3.7e-04  largest step 8.775e-02  sum of squares 7.078499e-02  refused
+   30  mu 3.7e-03  largest step 1.386e-02  sum of squares 5.617595e-02  accepted
+   31  mu 3.7e-04  largest step 8.215e-02  sum of squares 6.137873e-02  refused
+   32  mu 3.7e-03  largest step 1.280e-02  sum of squares 5.308039e-02  accepted
+   33  mu 3.7e-04  largest step 7.706e-02  sum of squares 5.495034e-02  refused
+   34  mu 3.7e-03  largest step 1.187e-02  sum of squares 5.058873e-02  accepted
+   35  mu 3.7e-04  largest step 7.242e-02  sum of squares 5.044332e-02  accepted
+   36  mu 1.5e-03  largest step 1.530e-02  sum of squares 3.952615e-02  accepted
+   37  mu 1.5e-04  largest step 8.652e-02  sum of squares 3.857371e-02  accepted
+   38  mu 1.5e-04  largest step 6.284e-02  sum of squares 3.193473e-02  accepted
+   39  mu 1.5e-05  largest step 2.454e-01  sum of squares 2.584134e-02  accepted
+   40  mu 1.5e-06  largest step 7.495e-01  sum of squares 3.677236e-02  refused
+   41  mu 1.5e-05  largest step 1.511e-01  sum of squares 2.330957e-02  accepted
+   42  mu 1.5e-06  largest step 6.649e-01  sum of squares 2.413688e-02  refused
+   43  mu 1.5e-05  largest step 1.157e-01  sum of squares 2.166456e-02  accepted
+   44  mu 1.5e-06  largest step 6.102e-01  sum of squares 1.877953e-02  accepted
+   45  mu 1.5e-06  largest step 4.205e-01  sum of squares 8.204237e-03  accepted
+   46  mu 3.7e-07  largest step 7.518e-01  sum of squares 2.975961e-03  accepted
+   47  mu 3.7e-07  largest step 3.489e-01  sum of squares 4.032116e-04  accepted
+   48  mu 3.7e-07  largest step 1.625e-01  sum of squares 8.220742e-05  accepted
+   49  mu 3.7e-07  largest step 7.555e-02  sum of squares 1.740158e-05  accepted
+   50  mu 3.7e-07  largest step 3.508e-02  sum of squares 3.726088e-06  accepted
+   51  mu 3.7e-07  largest step 1.627e-02  sum of squares 8.001322e-07  accepted
+   52  mu 3.7e-07  largest step 7.546e-03  sum of squares 1.719165e-07  accepted
+   53  mu 3.7e-07  largest step 3.498e-03  sum of squares 3.694063e-08  accepted
+   54  mu 3.7e-07  largest step 1.622e-03  sum of squares 7.937552e-09  accepted
+   55  mu 3.7e-07  largest step 7.518e-04  sum of squares 1.705550e-09  accepted
+   56  mu 3.7e-07  largest step 3.485e-04  sum of squares 3.664784e-10  accepted
+   57  mu 3.7e-07  largest step 1.615e-04  sum of squares 7.875497e-11  accepted
+   58  mu 3.7e-07  largest step 7.488e-05  sum of squares 1.693277e-11  accepted
+   59  mu 3.7e-07  largest step 3.471e-05  sum of squares 3.649265e-12  accepted
+   60  mu 3.7e-07  largest step 1.609e-05  sum of squares 7.950937e-13  accepted
+   61  mu 3.7e-07  largest step 7.458e-06  sum of squares 1.818299e-13  accepted
+   62  mu 3.7e-07  largest step 3.457e-06  sum of squares 5.006057e-14  accepted
+   63  mu 3.7e-07  largest step 1.602e-06  sum of squares 2.174785e-14  accepted
+   64  mu 3.7e-07  largest step 7.428e-07  sum of squares 1.566442e-14  accepted
+   65  mu 3.7e-07  largest step 3.443e-07  sum of squares 1.435730e-14  accepted
+   66  mu 3.7e-07  largest step 1.596e-07  sum of squares 1.407644e-14  accepted
+   67  mu 3.7e-07  largest step 7.398e-08  sum of squares 1.401610e-14  accepted
+   68  mu 3.7e-07  largest step 3.429e-08  sum of squares 1.400313e-14  accepted
+   69  mu 3.7e-07  largest step 1.590e-08  sum of squares 1.400034e-14  accepted
+   70  mu 3.7e-07  largest step 7.368e-09  sum of squares 1.399975e-14  accepted
+lsqnonlin stand-in: exitflag 2, step below TolX, 70 iterations, sum of squares 1.399975e-14
+warning: Matlab-style short-circuit operation performed for operator &
+warning: called from
+    Simulationprecision_brute_par at line 249 column 7
+    Monte_carlo at line 89 column 3
+    main_file at line 180 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+QE estimation complete
+only matching 30 years
+Convergence_QE.fig with 30 years saved
+warning: optimset: unrecognized option: 'Derivativecheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 37 column 1
+    main_file at line 237 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 37 column 1
+    main_file at line 237 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: sqp: QP subproblem failed to converge in 200 iterations
+warning: called from
+    sqp at line 441 column 9
+    fmincon at line 71 column 6
+    Simulationprecision_brute_par at line 53 column 2
+    main_file at line 237 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'DerivativeCheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 109 column 1
+    main_file at line 237 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 109 column 1
+    main_file at line 237 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'DerivativeCheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 120 column 2
+    main_file at line 237 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Hessian'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 120 column 2
+    main_file at line 237 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 120 column 2
+    main_file at line 237 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'DerivativeCheck'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 130 column 2
+    main_file at line 237 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'ScaleProblem'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 130 column 2
+    main_file at line 237 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'HessFcn'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 130 column 2
+    main_file at line 237 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+warning: optimset: unrecognized option: 'Algorithm'
+warning: called from
+    optimset>setoptionfields at line 213 column 9
+    optimset at line 195 column 5
+    Simulationprecision_brute_par at line 130 column 2
+    main_file at line 237 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+lsqnonlin stand-in: 140028 residuals, 140025 unknowns, 2819985 nonzeros; start, sum of squares 5.636085e+04
+    1  mu 3.7e+03  largest step 1.163e-01  sum of squares 2.907193e+03  accepted
+    2  mu 3.7e+02  largest step 9.599e-02  sum of squares 2.648786e+03  accepted
+    3  mu 3.7e+01  largest step 1.985e-01  sum of squares 1.597142e+03  accepted
+    4  mu 3.7e+00  largest step 2.359e-01  sum of squares 1.565351e+02  accepted
+    5  mu 3.7e-01  largest step 2.881e-01  sum of squares 1.763917e+01  accepted
+    6  mu 3.7e-02  largest step 2.109e-01  sum of squares 3.613394e+00  accepted
+    7  mu 3.7e-03  largest step 2.276e-01  sum of squares 2.917491e+00  accepted
+    8  mu 3.7e-03  largest step 9.815e-02  sum of squares 6.477746e-01  accepted
+    9  mu 3.7e-04  largest step 2.072e-01  sum of squares 6.673923e+00  refused
+   10  mu 3.7e-03  largest step 5.698e-02  sum of squares 3.509949e-01  accepted
+   11  mu 3.7e-04  largest step 1.844e-01  sum of squares 3.001932e+00  refused
+   12  mu 3.7e-03  largest step 4.113e-02  sum of squares 2.319506e-01  accepted
+   13  mu 3.7e-04  largest step 1.662e-01  sum of squares 1.500103e+00  refused
+   14  mu 3.7e-03  largest step 3.311e-02  sum of squares 1.698652e-01  accepted
+   15  mu 3.7e-04  largest step 1.510e-01  sum of squares 8.156468e-01  refused
+   16  mu 3.7e-03  largest step 2.850e-02  sum of squares 1.326899e-01  accepted
+   17  mu 3.7e-04  largest step 1.381e-01  sum of squares 4.772450e-01  refused
+   18  mu 3.7e-03  largest step 2.499e-02  sum of squares 1.085490e-01  accepted
+   19  mu 3.7e-04  largest step 1.269e-01  sum of squares 2.987656e-01  refused
+   20  mu 3.7e-03  largest step 2.221e-02  sum of squares 9.200723e-02  accepted
+   21  mu 3.7e-04  largest step 1.171e-01  sum of squares 1.994964e-01  refused
+   22  mu 3.7e-03  largest step 1.994e-02  sum of squares 8.022375e-02  accepted
+   23  mu 3.7e-04  largest step 1.085e-01  sum of squares 1.417436e-01  refused
+   24  mu 3.7e-03  largest step 1.805e-02  sum of squares 7.157440e-02  accepted
+   25  mu 3.7e-04  largest step 1.008e-01  sum of squares 1.068062e-01  refused
+   26  mu 3.7e-03  largest step 1.644e-02  sum of squares 6.506956e-02  accepted
+   27  mu 3.7e-04  largest step 9.393e-02  sum of squares 8.492545e-02  refused
+   28  mu 3.7e-03  largest step 1.506e-02  sum of squares 6.007666e-02  accepted
+   29  mu 3.7e-04  largest step 8.775e-02  sum of squares 7.078499e-02  refused
+   30  mu 3.7e-03  largest step 1.386e-02  sum of squares 5.617595e-02  accepted
+   31  mu 3.7e-04  largest step 8.215e-02  sum of squares 6.137873e-02  refused
+   32  mu 3.7e-03  largest step 1.280e-02  sum of squares 5.308039e-02  accepted
+   33  mu 3.7e-04  largest step 7.706e-02  sum of squares 5.495034e-02  refused
+   34  mu 3.7e-03  largest step 1.187e-02  sum of squares 5.058873e-02  accepted
+   35  mu 3.7e-04  largest step 7.242e-02  sum of squares 5.044332e-02  accepted
+   36  mu 1.5e-03  largest step 1.530e-02  sum of squares 3.952615e-02  accepted
+   37  mu 1.5e-04  largest step 8.652e-02  sum of squares 3.857371e-02  accepted
+   38  mu 1.5e-04  largest step 6.284e-02  sum of squares 3.193473e-02  accepted
+   39  mu 1.5e-05  largest step 2.454e-01  sum of squares 2.584134e-02  accepted
+   40  mu 1.5e-06  largest step 7.495e-01  sum of squares 3.677236e-02  refused
+   41  mu 1.5e-05  largest step 1.511e-01  sum of squares 2.330957e-02  accepted
+   42  mu 1.5e-06  largest step 6.649e-01  sum of squares 2.413688e-02  refused
+   43  mu 1.5e-05  largest step 1.157e-01  sum of squares 2.166456e-02  accepted
+   44  mu 1.5e-06  largest step 6.102e-01  sum of squares 1.877953e-02  accepted
+   45  mu 1.5e-06  largest step 4.205e-01  sum of squares 8.204237e-03  accepted
+   46  mu 3.7e-07  largest step 7.518e-01  sum of squares 2.975961e-03  accepted
+   47  mu 3.7e-07  largest step 3.489e-01  sum of squares 4.032116e-04  accepted
+   48  mu 3.7e-07  largest step 1.625e-01  sum of squares 8.220742e-05  accepted
+   49  mu 3.7e-07  largest step 7.555e-02  sum of squares 1.740158e-05  accepted
+   50  mu 3.7e-07  largest step 3.508e-02  sum of squares 3.726088e-06  accepted
+   51  mu 3.7e-07  largest step 1.627e-02  sum of squares 8.001322e-07  accepted
+   52  mu 3.7e-07  largest step 7.546e-03  sum of squares 1.719165e-07  accepted
+   53  mu 3.7e-07  largest step 3.498e-03  sum of squares 3.694063e-08  accepted
+   54  mu 3.7e-07  largest step 1.622e-03  sum of squares 7.937552e-09  accepted
+   55  mu 3.7e-07  largest step 7.518e-04  sum of squares 1.705550e-09  accepted
+   56  mu 3.7e-07  largest step 3.485e-04  sum of squares 3.664784e-10  accepted
+   57  mu 3.7e-07  largest step 1.615e-04  sum of squares 7.875497e-11  accepted
+   58  mu 3.7e-07  largest step 7.488e-05  sum of squares 1.693277e-11  accepted
+   59  mu 3.7e-07  largest step 3.471e-05  sum of squares 3.649265e-12  accepted
+   60  mu 3.7e-07  largest step 1.609e-05  sum of squares 7.950937e-13  accepted
+   61  mu 3.7e-07  largest step 7.458e-06  sum of squares 1.818299e-13  accepted
+   62  mu 3.7e-07  largest step 3.457e-06  sum of squares 5.006057e-14  accepted
+   63  mu 3.7e-07  largest step 1.602e-06  sum of squares 2.174785e-14  accepted
+   64  mu 3.7e-07  largest step 7.428e-07  sum of squares 1.566442e-14  accepted
+   65  mu 3.7e-07  largest step 3.443e-07  sum of squares 1.435730e-14  accepted
+   66  mu 3.7e-07  largest step 1.596e-07  sum of squares 1.407644e-14  accepted
+   67  mu 3.7e-07  largest step 7.398e-08  sum of squares 1.401610e-14  accepted
+   68  mu 3.7e-07  largest step 3.429e-08  sum of squares 1.400313e-14  accepted
+   69  mu 3.7e-07  largest step 1.590e-08  sum of squares 1.400034e-14  accepted
+   70  mu 3.7e-07  largest step 7.368e-09  sum of squares 1.399975e-14  accepted
+lsqnonlin stand-in: exitflag 2, step below TolX, 70 iterations, sum of squares 1.399975e-14
+warning: Matlab-style short-circuit operation performed for operator &
+warning: called from
+    Simulationprecision_brute_par at line 249 column 7
+    main_file at line 237 column 2
+    run at line 78 column 7
+    code/run_530.m at line 34 column 3
+
+Figure A1 saved
+Table A1 - QE parameters only matching 30 saved
+Figure 1 saved
+driver: seconds in main_file 127.4
+driver: end 22-Dec-2026 14:20:44, saved valemp_use sol_sim sol_sim_use Hvector Lvector emp_value u low_skill_wage_emp log_par drv_err
