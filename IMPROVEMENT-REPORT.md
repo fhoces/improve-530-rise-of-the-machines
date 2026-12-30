@@ -5,8 +5,8 @@
 | Study | The Rise of the Machines: Automation, Horizontal Innovation, and Income Inequality |
 | Authors | David Hémous and Morten Olsen, 2022 |
 | Version used | American Economic Journal: Macroeconomics 14(1), 179-223, https://doi.org/10.1257/mac.20160164 |
-| Census score before | 4 of 7: code and data published, licensed software needed (MATLAB) |
-| Census score after | 6 of 7: the study re-runs and matches Figure 3. The project lead decided on 22 December 2026 that the figure decides, not the 8.7 points of the text, which the run misses (section 5). Marks: "Octave with our stand-ins"; our driver; parameters as stored; processed data; baseline run "re-run in part" |
+| Census score before | 3 of 6: code and data published, licensed software needed (MATLAB) |
+| Census score after | 5 of 6: the study re-runs and matches Figure 3. The project lead decided on 22 December 2026 that the figure decides, not the 8.7 points of the text, which the run misses (section 5). Marks: "Octave with our stand-ins"; our driver; parameters as stored; processed data; baseline run "re-run in part" |
 | Date | 22 December 2026 |
 | Done by | Claude Opus 5.6 (runs, checks, this report), from a plan by Claude Fable 5.2, under the census project's improvement protocol. The stand-in functions come from an earlier run of the same day. A further Claude Opus 5.6 agent did the second check |
 | Cost | 10.55 dollars at API list prices: 1.59 for the stand-in functions, 2.99 for the runs and checks, 5.97 for the second check, all of 22 December |
@@ -88,7 +88,7 @@ The package also holds older solutions, with other parameters. Five of them give
 - The baseline run stops after Figure 3 and Table 1 are saved, at line 497 of the authors' `main_file.m`. That line rounds typed-in
   numbers for an appendix table with a form of `round` that Octave lacks.
 - The run does not give the 8.7 points of the text. The project lead knew this when ruling that Figure 3 decides. If the text decided, the score
-  would be 5 of 7.
+  would be 4 of 6.
 
 ## 6. Choices the paper does not state
 - **Which stored file is Figure 3.** The package's file `output/FiguresPaper/Figure3.fig` draws the 30-year run, because the second run
